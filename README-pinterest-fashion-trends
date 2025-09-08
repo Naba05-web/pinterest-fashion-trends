@@ -54,3 +54,26 @@ SELECT
   ratings / click_rate AS rating_per_click
 FROM pinterest_fashion_datasetx
 WHERE click_rate > 0;
+
+## Key Insights
+
+Pastel & light pink palettes drove 30% higher engagement vs. darker colors
+
+Posting between 6–9 PM increased clicks by ~20%
+
+Brands with mid-range pricing had stronger average ratings compared to high-priced items
+
+Engagement varied by demographics, with certain age groups showing higher alignment between clicks & ratings
+
+**Dashboard** 
+in-files
+
+
+## Soft Skills Highlight
+
+
+Framed technical SQL outputs into visual, story-driven insights
+
+Designed dashboards understandable to non-technical marketing teams
+
+Balanced analytical rigor with business context
